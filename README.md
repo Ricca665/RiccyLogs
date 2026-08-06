@@ -1,5 +1,5 @@
 # RiccyLogs
-A minimalist logging utility
+A minimal logging utility
 
 # How to use
 Firstly install it
