@@ -3,6 +3,7 @@ A minimalist logging utility
 
 # How to use
 Firstly install it
+(package is temporarly not avaiable on PyPI!)
 ```
 python -m pip install riccyLogs --break-system-packages
 ```
