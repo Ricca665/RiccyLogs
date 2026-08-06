@@ -9,7 +9,7 @@ python -m pip install riccyLogs --break-system-packages
 ```
 
 Then use it!
-```
+```python
 from riccyLogs import RiccyLogs
 
 # initialize it
