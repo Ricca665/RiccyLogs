@@ -22,7 +22,7 @@ class RiccyLogs():
         sys.stdout.write(text.join(["", end]))
 
     def remove_log_type(self, long_name:str) -> None:
-        if long_name == "ERROR" or long_name == "WARNING":
+        if long_name == "ERROR" or long_name == "WARNING" or long_name == "INFO":
             print("[WARN: RiccyLogs]: Trying to remove built ins!")
             return
 
