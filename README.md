@@ -5,7 +5,7 @@ A minimal logging utility
 Firstly install it
 (package is temporarly not avaiable on PyPI!)
 ```
-python -m pip install riccyLogs --break-system-packages
+python -m pip install RiccyLogs --break-system-packages
 ```
 
 Then use it!
