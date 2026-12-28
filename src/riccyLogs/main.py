@@ -16,7 +16,7 @@ class RiccyLogs():
 
         self.add_log_type("ERROR",   "ERR",  Fore.RED, _ex)
         self.add_log_type("WARNING", "WARN", Fore.YELLOW)
-        self.add_log_type("INFO",    "INFO", Fore.WHITE)
+        self.add_log_type("INFO",    "INFO", Fore.MAGENTA)
 
     def _print(self, text:str, end="\n"):
         sys.stdout.write(text.join(["", end]))
